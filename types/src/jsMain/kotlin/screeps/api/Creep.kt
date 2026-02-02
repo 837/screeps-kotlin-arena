@@ -91,7 +91,7 @@ external open class Creep : GameObject {
      * @param options An object with additional options that are passed to {@link findPath}.
      * @returns Either {@link OK} or one of ERR_* error codes.
      */
-    fun moveTo(target: Position, options: FindPathOptions = definedExternally): ScreepsReturnCode
+    fun moveTo(target: Position, options: FindPathOptions? = definedExternally): ScreepsReturnCode
 
     /**
      * Pick up an item (a dropped piece of resource). Requires the {@link CARRY} body part.

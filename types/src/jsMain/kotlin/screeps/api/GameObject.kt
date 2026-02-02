@@ -75,7 +75,7 @@ external open class GameObject : Position {
      * @param positions The positions to search among. An array of {@link GameObject} or any objects containing x and y properties.
      * @returns the closest object from {@link positions}.
      */
-    fun <T : Position> findClosestByRange(positions: Array<T>): T
+    fun <T : Position> findClosestByRange(positions: Array<T>): T?
 
     /**
      * Find all objects in the specified linear range.
